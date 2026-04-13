@@ -1,0 +1,60 @@
+# Commandes utiles pour cleanGPT
+#
+# Tu peux copier/coller celles qui t'intéressent dans PowerShell.
+
+######################
+# Installation globale
+######################
+
+py -m pip install --upgrade pip
+py -m pip install playwright
+py -m playwright install chrome
+
+
+############################
+# Script 1 : delete_chats
+############################
+
+cd "C:\Users\Feliz\Desktop\GPT_cleaner\delete_chats"
+py -m pip install -r requirements.txt
+py main.py --dry-run
+# Suppression réelle (après lecture attentive) :
+# py main.py --live
+
+
+############################
+# Script 2 : oldest_chat_info
+############################
+
+cd "C:\Users\Feliz\Desktop\GPT_cleaner\oldest_chat_info"
+py -m pip install -r requirements.txt
+py main.py
+
+
+############################
+# Script 3 : single_exchange_chats
+############################
+
+cd "C:\Users\Feliz\Desktop\GPT_cleaner\single_exchange_chats"
+py -m pip install -r requirements.txt
+py main.py
+
+
+############################
+# Profil Playwright corrompu ?
+############################
+
+# Si un script plante au démarrage du navigateur, tu peux supprimer
+# le profil Playwright partagé et le laisser se recréer.
+
+cd "C:\Users\Feliz\Desktop\GPT_cleaner"
+Remove-Item -Recurse -Force .\chatgpt_profile
+
+
+############################
+# Fichier d'identifiants
+############################
+
+cd "C:\Users\Feliz\Desktop\GPT_cleaner"
+notepad .\chatgpt_credentials.txt
+

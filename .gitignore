@@ -1,0 +1,8 @@
+chatgpt_profile/
+chatgpt_profile_fresh/
+*_fresh/
+__pycache__/
+*.py[cod]
+chatgpt_credentials.txt
+chatgpt_load_issue.png
+
